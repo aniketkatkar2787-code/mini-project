@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Recommendation</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#eef5ff;
+}
+
+nav{
+background:#0d6efd;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+color:white;
+margin:0;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+max-width:900px;
+margin:30px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid #ccc;
+}
+
+th{
+background:#0d6efd;
+color:white;
+}
+
+th,td{
+padding:12px;
+text-align:center;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+background:#198754;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#157347;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>AI Study Planner</h2>
+
+<ul>
+<a hrf="index">AI Study</a>
+      <a href="page2">Features</a>
+      <a href="page3">About</a>
+      <a href="page4">Contact</a>
+      <a href="page5">Planner</a>
+</ul>
+</nav>
+
+<div class="container">
+
+<h1>AI Recommended Study Schedule</h1>
+
+<p>
+The AI analyzes your selected subjects, available study hours,
+learning goals, and exam dates to prepare an effective study timetable.
+</p>
+
+<table>
+
+<tr>
+<th>Time</th>
+<th>Activity</th>
+</tr>
+
+<tr>
+<td>6:00 AM - 7:00 AM</td>
+<td>Mathematics Practice</td>
+</tr>
+
+<tr>
+<td>7:15 AM - 8:00 AM</td>
+<td>Science Revision</td>
+</tr>
+
+<tr>
+<td>5:00 PM - 6:00 PM</td>
+<td>English Reading</td>
+</tr>
+
+<tr>
+<td>6:15 PM - 7:00 PM</td>
+<td>Programming Practice</td>
+</tr>
+
+<tr>
+<td>8:00 PM - 8:30 PM</td>
+<td>Quick Revision</td>
+</tr>
+
+</table>
+
+<h2>AI Recommendations</h2>
+
+<ul>
+<li>Study difficult subjects first.</li>
+<li>Take a 10-minute break every hour.</li>
+<li>Revise old topics daily.</li>
+<li>Solve mock tests every weekend.</li>
+<li>Sleep at least 7–8 hours.</li>
+<li>Stay hydrated while studying.</li>
+<li>Avoid mobile distractions.</li>
+</ul>
+
+<button onclick="savePlan()">Save Plan</button>
+
+<p id="msg"></p>
+
+</div>
+
+<footer>
+
+<p>Name : <b>YASHRAJ MAHESH WAGHMARE</b></p>
+
+<p>College : ABIT | Course : CO</p>
+
+<p>Date : 29/06/2026</p>
+
+</footer>
+
+<script>
+
+function savePlan(){
+document.getElementById("msg").innerHTML=
+"<h3 style='color:green;'>✔ Your AI Study Plan has been saved successfully!</h3>";
+}
+
+</script>
+
+</body>
+</html>

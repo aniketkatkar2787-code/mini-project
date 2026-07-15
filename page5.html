@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Progress Tracker</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f3f8f4;
+}
+
+nav{
+background:#198754;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+color:white;
+margin:0;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+max-width:900px;
+margin:30px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+}
+
+.task{
+margin:15px 0;
+font-size:18px;
+}
+
+.progress{
+height:25px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+margin-top:20px;
+}
+
+.bar{
+height:25px;
+width:0%;
+background:#198754;
+transition:1s;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+background:#198754;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>AI Study Planner</h2>
+
+<ul>
+
+<a hrf="index">AI Study</a>
+      <a href="page2">Features</a>
+      <a href="page3">About</a>
+      <a href="page4">Contact</a>
+      <a href="page5">Planner</a>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h1>Progress Tracker</h1>
+
+<p>Mark completed tasks to track your daily learning progress.</p>
+
+<div class="task">
+<input type="checkbox" class="c"> Mathematics - Chapter 5
+</div>
+
+<div class="task">
+<input type="checkbox" class="c"> Science Revision
+</div>
+
+<div class="task">
+<input type="checkbox" class="c"> English Grammar
+</div>
+
+<div class="task">
+<input type="checkbox" class="c"> Programming Practice
+</div>
+
+<div class="task">
+<input type="checkbox" class="c"> Solve Mock Test
+</div>
+
+<button onclick="updateProgress()">Update Progress</button>
+
+<div class="progress">
+<div class="bar" id="bar"></div>
+</div>
+
+<h3 id="text">0% Completed</h3>
+
+</div>
+
+<footer>
+
+<p>Name : <b>YASHRAJ MAHESH WAGHMARE</b></p>
+
+<p>College : ABIT | Course : CO</p>
+
+<p>Date : 29/06/2026</p>
+
+</footer>
+
+<script>
+
+function updateProgress(){
+
+let check=document.querySelectorAll(".c");
+
+let done=0;
+
+check.forEach(function(box){
+
+if(box.checked) done++;
+
+});
+
+let percent=(done/check.length)*100;
+
+document.getElementById("bar").style.width=percent+"%";
+
+document.getElementById("text").innerHTML=percent+"% Completed";
+
+}
+
+</script>
+
+</body>
+</html>
